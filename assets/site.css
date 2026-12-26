@@ -184,3 +184,43 @@ figcaption{color:var(--muted);font-size:14px;margin-top:8px}
   .price{font-size:16px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   section.box{padding:18px 16px}
 }
+/* Tối ưu responsive 26/12/2026 (Tuấn yêu cầu điện thoại + máy tính) */
+/* Ảnh thân bài: contain để không cắt dải logo mẫu TDL */
+.seo-figure img{object-fit:contain!important;background:#fff}
+/* Card desktop đều nhau: tiêu đề tối đa 2 dòng, SKU tối đa 2 dòng */
+.card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .sku{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.card .bd{display:flex;flex-direction:column;flex:1}.card .price{margin-top:auto}
+/* Header khổ trung gian 769–1120px: bỏ nút liên hệ trùng CTA nổi, tránh tràn/cắt menu */
+@media(min-width:769px) and (max-width:1120px){
+  .site-header{padding:12px 16px;gap:10px}
+  .site-header .contact{display:none!important}
+  .site-header nav.desktop-nav{font-size:14px}
+  .site-header nav a,.nav-dropdown-trigger{padding:8px 9px}
+  .site-header .logo .brand-name{font-size:16px}
+}
+@media(max-width:768px){
+  .hero{padding:26px 18px;border-radius:16px}
+  .hero-search{gap:8px}.hero-search input{flex:1 1 190px;min-width:0;padding:13px 14px}
+  .hero-search button{flex:0 0 auto;padding:13px 18px;min-height:48px}
+  .two{padding:16px;gap:20px;border-radius:16px}
+  .price-big{font-size:24px!important}
+  .cta a{padding:15px 12px;font-size:17px;min-height:52px}
+  .menu-toggle{min-width:44px;min-height:44px}
+  .mobile-nav{top:64px}.mobile-nav a{padding:15px 18px}
+  .mobile-cta-bar a{min-height:46px}
+  .breadcrumb{font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+  table{font-size:14px}th,td{padding:9px}th{width:38%}
+  .category-icon{width:52px;height:52px;font-size:26px;margin-top:16px}
+  .category-card div{padding:12px}.category-card strong{font-size:15px;line-height:1.4}
+  .trust-item{padding:14px 10px}
+  .cat-chip{padding:9px 12px;font-size:13.5px}
+  .card .bd{padding:12px}
+  section.box h2{font-size:21px;line-height:1.35}
+  .article-body img,.seo-figure img{border-radius:12px}
+}
+@media(max-width:380px){
+  .grid,.card-grid,.related-products{gap:10px!important}
+  .card .im{height:112px}.card img{height:112px}
+  .mobile-cta-bar a{font-size:12.5px;padding:10px 2px}
+}
